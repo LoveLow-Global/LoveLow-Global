@@ -1,6 +1,6 @@
 # Hi, I'm Jihyung (Jay)
 
-I'm majoring in Creative Technology Management & Cognitive Science at Yonsei University. I used to be a Computer Science exchange student at Dartmouth College (2025-2026). I'm mainly **Learning from Graphs using Julia**.
+I'm majoring in Creative Technology Management & Cognitive Science at Yonsei University. I used to be a Computer Science exchange student at Dartmouth College (2025-2026). I'm **Learning from Graphs ft. Julia**.
 
 Please check my [LinkedIn](https://www.linkedin.com/in/lovelow) for more detailed info on me!
 
@@ -14,8 +14,8 @@ I love snowboarding in winter, try to find me on the slopes! I play baseball whe
 
 | Category | Skills |
 | :--- | :--- |
-| **Programming** | Julia (Proficient) , Python (Competent), Rust (Familiar), R (Familiar)|
-| **Languages** | English, Korean, (trying to learn) French Canadian |
+| **Programming** | Julia (Expert), Python (Solid), Rust (Familiar), R (Familiar)|
+| **Languages** | English, Korean, French Canadian (okay for this one I can barely order at Timmies)|
 
 ## Connect with Me
 
